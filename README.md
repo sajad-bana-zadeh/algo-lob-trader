@@ -1,7 +1,8 @@
 
-````markdown
 # 🧠 Algo-LOB
-**Algo-LOB** یک پلتفرم شبیه‌سازی، بک‌تست، و پژوهش در مورد معاملات الگوریتمی مبتنی بر *Limit Order Book* است.  
+**Algo-LOB**
+<br>
+ یک پلتفرم شبیه‌سازی، بک‌تست، و پژوهش در مورد معاملات الگوریتمی مبتنی بر *Limit Order Book* است.  
 این پروژه برای توسعه و ارزیابی استراتژی‌های **market-making**، **taker/maker execution**، و **RL-based trading agents** طراحی شده است.
 
 ---
