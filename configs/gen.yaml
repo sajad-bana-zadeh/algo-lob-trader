@@ -1,0 +1,3 @@
+seed: 42
+model: diffusion
+steps: 200

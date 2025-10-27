@@ -1,0 +1,11 @@
+seed: 42
+window: 200
+features: [lob_levels, imbalance, ofi, microprice, vol]
+model:
+  d_model: 128
+  n_heads: 4
+  dropout: 0.1
+trainer:
+  batch_size: 128
+  lr: 3e-4
+  epochs: 1

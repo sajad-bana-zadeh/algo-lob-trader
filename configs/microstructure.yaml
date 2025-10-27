@@ -1,0 +1,6 @@
+taker_bps: 1.0
+maker_bps: -0.2
+slip_bps: 2.0
+impact_alpha: 0.02
+impact_beta: 1.0
+impact_levels: 3

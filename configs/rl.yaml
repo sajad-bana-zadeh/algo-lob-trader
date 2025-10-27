@@ -1,0 +1,17 @@
+seed: 42
+algo: PPO
+ppo:
+  clip: 0.2
+  entropy_coef: 0.01
+  vf_coef: 0.5
+  gae_lambda: 0.95
+  gamma: 0.99
+env:
+  max_steps: 2000
+  pos_max: 50
+  q_max: 10
+costs:
+  lambda_cost: 1.0
+  kappa_risk: 2.0
+  rho_drawdown: 1.0
+scenarios: [normal]

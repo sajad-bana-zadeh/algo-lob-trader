@@ -1,0 +1,4 @@
+
+scenarios: [normal, spoof, depth_collapse, vol_spike]
+slips: [1.0, 2.0]
+takes: [0.02, 0.05]

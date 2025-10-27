@@ -1,0 +1,3 @@
+seed: 42
+snapshot_stride: 10
+levels: 5
